@@ -1,0 +1,135 @@
+<RCC>
+    <qresource prefix="/qml">
+	<file alias="QUAVControl/Controls/AnalyzePage.qml">src/QmlControls/AnalyzePage.qml</file>
+        <file alias="QUAVControl/Controls/MainToolBar.qml">src/QmlControls/MainToolBar.qml</file>
+        <file alias="QUAVControl/Controls/MainStatusIndicator.qml">src/QmlControls/MainStatusIndicator.qml</file>
+	<file alias="QUAVControl/Controls/MAVLinkMessageButton.qml">src/QmlControls/MAVLinkMessageButton.qml</file>
+        <file alias="QUAVControl/Controls/QUAVColoredImage.qml">src/QmlControls/QUAVColoredImage.qml</file>
+        <file alias="QUAVControl/Controls/QUAVButton.qml">src/QmlControls/QUAVButton.qml</file>
+        <file alias="QUAVControl/Controls/QUAVCheckBox.qml">src/QmlControls/QUAVCheckBox.qml</file>
+	<file alias="QUAVControl/Controls/QUAVComboBox.qml">src/QmlControls/QUAVComboBox.qml</file>
+        <file alias="QUAVControl/Controls/QUAVFlickable.qml">src/QmlControls/QUAVFlickable.qml</file>
+        <file alias="QUAVControl/Controls/QUAVLabel.qml">src/QmlControls/QUAVLabel.qml</file>
+        <file alias="QUAVControl/Controls/QUAVMapLabel.qml">src/QmlControls/QUAVMapLabel.qml</file>
+	<file alias="QUAVControl/Controls/QUAVMouseArea.qml">src/QmlControls/QUAVMouseArea.qml</file>
+	<file alias="QUAVControl/Controls/QUAVPopupDialog.qml">src/QmlControls/QUAVPopupDialog.qml</file>
+        <file alias="QUAVControl/Controls/QUAVToolBarButton.qml">src/QmlControls/QUAVToolBarButton.qml</file>
+	<file alias="QUAVControl/Controls/QUAVSimpleMessageDialog.qml">src/QmlControls/QUAVSimpleMessageDialog.qml</file>
+	<file alias="QUAVControl/Controls/SetupPage.qml">src/QmlControls/SetupPage.qml</file>
+	<file alias="QUAVControl/Controls/SubMenuButton.qml">src/QmlControls/SubMenuButton.qml</file>
+        <file alias="QUAVControl/Controls/qmldir">src/QmlControls/QUAVControl/Controls/qmldir</file>
+
+	<file alias="QUAVControl/FlightDisplay/FlightDisplayViewWidgets.qml">src/FlightDisplay/FlightDisplayViewWidgets.qml</file>
+        <file alias="QUAVControl/FlightDisplay/FlyView.qml">src/FlightDisplay/FlyView.qml</file>
+	<file alias="QUAVControl/FlightDisplay/FlyViewInstrumentalPanel.qml">src/FlightDisplay/FlyViewInstrumentalPanel.qml</file>
+        <file alias="QUAVControl/FlightDisplay/FlyViewMap.qml">src/FlightDisplay/FlyViewMap.qml</file>
+        <file alias="QUAVControl/FlightDisplay/FlyViewVideo.qml">src/FlightDisplay/FlyViewVideo.qml</file>
+        <file alias="QUAVControl/FlightDisplay/FlyViewWidgetLayer.qml">src/FlightDisplay/FlyViewWidgetLayer.qml</file>
+        <file alias="QUAVControl/FlightDisplay/qmldir">src/QmlControls/QUAVControl/FlightDisplay/qmldir</file>
+
+        <file alias="QUAVControl/FlightMap/FlightMap.qml">src/FlightMap/FlightMap.qml</file>
+	<file alias="QUAVControl/FlightMap/ProximityRadarValues.qml">src/FlightMap/ProximityRadarValues.qml</file>
+	<file alias="QUAVControl/FlightMap/ProximityRadarVideoView.qml">src/FlightMap/Widgets/ProximityRadarVideoView.qml</file>
+        <file alias="QUAVControl/FlightMap/MapScale.qml">src/FlightMap/Widgets/MapScale.qml</file>
+	<file alias="QUAVControl/FlightMap/QUAVArtificialHorizon.qml">src/FlightMap/Widgets/QUAVArtificialHorizon.qml</file>
+	<file alias="QUAVControl/FlightMap/QUAVAttitudeWidget.qml">src/FlightMap/Widgets/QUAVAttitudeWidget.qml</file>
+	<file alias="QUAVControl/FlightMap/QUAVCompassWidget.qml">src/FlightMap/Widgets/QUAVCompassWidget.qml</file>
+	<file alias="QUAVControl/FlightMap/QUAVPitchIndicator.qml">src/FlightMap/Widgets/QUAVPitchIndicator.qml</file>
+        <file alias="QUAVControl/FlightMap/qmldir">src/QmlControls/QUAVControl/FlightMap/qmldir</file>
+
+
+        <file alias="QUAVControl/ScreenTools/ScreenTools.qml">src/QmlControls/ScreenTools.qml</file>
+        <file alias="QUAVControl/ScreenTools/qmldir">src/QmlControls/QUAVControl/ScreenTools/qmldir</file>
+
+	<file alias="AnalyzeView.qml">src/ui/AnalyzeView.qml</file>
+	<file alias="AppSettings.qml">src/ui/AppSettings.qml</file>
+	<file alias="GeoTagPage.qml">src/ui/GeoTagPage.qml</file>
+        <file alias="MainRootWindow.qml">src/ui/MainRootWindow.qml</file>
+
+	<file alias="MavlinkConsolePage.qml">src/ui/MavlinkConsolePage.qml</file>
+	<file alias="MavlinkInspectorPage.qml">src/ui/MavlinkInspectorPage.qml</file>
+
+	<file alias="LogDownloadPage.qml">src/ui/LogDownloadPage.qml</file>
+        <file alias="CameraButton.qml">src/ui/CameraButton.qml</file>
+        <file alias="Popup.qml">src/ui/Popup.qml</file>
+        <file alias="CameraListPopup.qml">src/ui/CameraListPopup.qml</file>
+        <file alias="CameraListButton.qml">src/ui/CameraListButton.qml</file>
+	<file alias="FlightDisplayViewUVC.qml">src/ui/FlightDisplayViewUVC.qml</file>
+	<file alias="FlightDisplayViewUVF.qml">src/ui/FlightDisplayViewUVF.qml</file>
+        <file alias="PhotoCaptureControls.qml">src/ui/PhotoCaptureControls.qml</file>
+	<file alias="QUAVInstrumentWidget.qml">src/ui/QUAVInstrumentWidget.qml</file>
+	<file alias="QUAVInstrumentWidgetAlternate.qml">src/ui/QUAVInstrumentWidgetAlternate.qml</file>
+	<file alias="FirmwareUpgrade.qml">src/ui/FirmwareUpgrade.qml</file>
+	<file alias="SetupView.qml">src/ui/SetupView.qml</file>
+	<file alias="VibrationPage.qml">src/ui/VibrationPage.qml</file>
+    </qresource>
+    <qresource prefix="/json">
+        <file alias="ADSBVehicleManager.SettingsGroup.json">src/Settings/ADSBVehicleManager.SettingsGroup.json</file>
+        <file alias="APMMavlinkStreamRate.SettingsGroup.json">src/Settings/APMMavlinkStreamRate.SettingsGroup.json</file>
+        <file alias="App.SettingsGroup.json">src/Settings/App.SettingsGroup.json</file>
+        <file alias="AutoConnect.SettingsGroup.json">src/Settings/AutoConnect.SettingsGroup.json</file>
+        <file alias="BrandImage.SettingsGroup.json">src/Settings/BrandImage.SettingsGroup.json</file>
+        <file alias="BreachReturn.FactMetaData.json">src/MissionManager/BreachReturn.FactMetaData.json</file>
+        <file alias="CameraCalc.FactMetaData.json">src/MissionManager/CameraCalc.FactMetaData.json</file>
+        <file alias="CameraSection.FactMetaData.json">src/MissionManager/CameraSection.FactMetaData.json</file>
+        <file alias="CameraSpec.FactMetaData.json">src/MissionManager/CameraSpec.FactMetaData.json</file>
+        <file alias="CorridorScan.SettingsGroup.json">src/MissionManager/CorridorScan.SettingsGroup.json</file>
+        <file alias="RemoteID.SettingsGroup.json">src/Settings/RemoteID.SettingsGroup.json</file>
+        <file alias="EditPositionDialog.FactMetaData.json">src/QmlControls/EditPositionDialog.FactMetaData.json</file>
+        <file alias="FirmwareUpgrade.SettingsGroup.json">src/Settings/FirmwareUpgrade.SettingsGroup.json</file>
+        <file alias="FlightMap.SettingsGroup.json">src/Settings/FlightMap.SettingsGroup.json</file>
+        <file alias="FlyView.SettingsGroup.json">src/Settings/FlyView.SettingsGroup.json</file>
+        <file alias="FWLandingPattern.FactMetaData.json">src/MissionManager/FWLandingPattern.FactMetaData.json</file>
+        <file alias="MavCmdInfoCommon.json">src/MissionManager/MavCmdInfoCommon.json</file>
+        <file alias="MavCmdInfoFixedWing.json">src/MissionManager/MavCmdInfoFixedWing.json</file>
+        <file alias="MavCmdInfoMultiRotor.json">src/MissionManager/MavCmdInfoMultiRotor.json</file>
+        <file alias="MavCmdInfoRover.json">src/MissionManager/MavCmdInfoRover.json</file>
+        <file alias="MavCmdInfoSub.json">src/MissionManager/MavCmdInfoSub.json</file>
+        <file alias="MavCmdInfoVTOL.json">src/MissionManager/MavCmdInfoVTOL.json</file>
+        <file alias="MissionSettings.FactMetaData.json">src/MissionManager/MissionSettings.FactMetaData.json</file>
+        <file alias="OfflineMaps.SettingsGroup.json">src/Settings/OfflineMaps.SettingsGroup.json</file>
+        <file alias="PlanView.SettingsGroup.json">src/Settings/PlanView.SettingsGroup.json</file>
+        <file alias="QGCMapCircle.Facts.json">src/MissionManager/QGCMapCircle.Facts.json</file>
+        <file alias="RallyPoint.FactMetaData.json">src/MissionManager/RallyPoint.FactMetaData.json</file>
+        <file alias="RCToParamDialog.FactMetaData.json">src/QmlControls/RCToParamDialog.FactMetaData.json</file>
+        <file alias="RTK.SettingsGroup.json">src/Settings/RTK.SettingsGroup.json</file>
+        <file alias="SpeedSection.FactMetaData.json">src/MissionManager/SpeedSection.FactMetaData.json</file>
+        <file alias="StructureScan.SettingsGroup.json">src/MissionManager/StructureScan.SettingsGroup.json</file>
+        <file alias="Survey.SettingsGroup.json">src/MissionManager/Survey.SettingsGroup.json</file>
+        <file alias="TransectStyle.SettingsGroup.json">src/MissionManager/TransectStyle.SettingsGroup.json</file>
+        <file alias="Units.SettingsGroup.json">src/Settings/Units.SettingsGroup.json</file>
+        <file alias="USBBoardInfo.json">src/comm/USBBoardInfo.json</file>
+        <file alias="Vehicle/BatteryFact.json">src/Vehicle/BatteryFact.json</file>
+        <file alias="Vehicle/ClockFact.json">src/Vehicle/ClockFact.json</file>
+        <file alias="Vehicle/DistanceSensorFact.json">src/Vehicle/DistanceSensorFact.json</file>
+        <file alias="Vehicle/EscStatusFactGroup.json">src/Vehicle/EscStatusFactGroup.json</file>
+        <file alias="Vehicle/EstimatorStatusFactGroup.json">src/Vehicle/EstimatorStatusFactGroup.json</file>
+        <file alias="Vehicle/GPSFact.json">src/Vehicle/GPSFact.json</file>
+        <file alias="Vehicle/GPSRTKFact.json">src/Vehicle/GPSRTKFact.json</file>
+        <file alias="Vehicle/SetpointFact.json">src/Vehicle/SetpointFact.json</file>
+        <file alias="Vehicle/LocalPositionFact.json">src/Vehicle/LocalPositionFact.json</file>
+        <file alias="Vehicle/LocalPositionSetpointFact.json">src/Vehicle/LocalPositionFact.json</file>
+        <file alias="Vehicle/SubmarineFact.json">src/Vehicle/SubmarineFact.json</file>
+        <file alias="Vehicle/TemperatureFact.json">src/Vehicle/TemperatureFact.json</file>
+        <file alias="Vehicle/TerrainFactGroup.json">src/Vehicle/TerrainFactGroup.json</file>
+        <file alias="Vehicle/VehicleFact.json">src/Vehicle/VehicleFact.json</file>
+        <file alias="Vehicle/VibrationFact.json">src/Vehicle/VibrationFact.json</file>
+        <file alias="Vehicle/WindFact.json">src/Vehicle/WindFact.json</file>
+        <file alias="Vehicle/HygrometerFact.json">src/Vehicle/HygrometerFact.json</file>
+        <file alias="Vehicle/GeneratorFact.json">src/Vehicle/GeneratorFact.json</file>
+        <file alias="Vehicle/EFIFact.json">src/Vehicle/EFIFact.json</file>
+        <file alias="Vehicle/GimbalFact.json">src/Gimbal/GimbalFact.json</file>
+        <file alias="Video.SettingsGroup.json">src/Settings/Video.SettingsGroup.json</file>
+        <file alias="VTOLLandingPattern.FactMetaData.json">src/MissionManager/VTOLLandingPattern.FactMetaData.json</file>
+        <file alias="GimbalController.SettingsGroup.json">src/Settings/GimbalController.SettingsGroup.json</file>
+    </qresource>
+    <qresource prefix="/MockLink">
+        <file alias="APMArduSubMockLink.params">src/comm/APMArduSubMockLink.params</file>
+        <file alias="PX4MockLink.params">src/comm/PX4MockLink.params</file>
+        <file alias="General.MetaData.json">src/comm/MockLink.General.MetaData.json</file>
+        <file alias="General.MetaData.json.xz">src/comm/MockLink.General.MetaData.json.xz</file>
+        <file alias="Parameter.MetaData.json.xz">src/comm/MockLink.Parameter.MetaData.json.xz</file>
+        <file alias="Parameter.MetaData.json">src/comm/MockLink.Parameter.MetaData.json</file>
+        <file alias="Arduplane.params.ftp.bin">src/comm/Mocklink.Arduplane.params.ftp.bin</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,3 @@
+Module QUAVControl.ScreenTools
+
+singleton ScreenTools 1.0 ScreenTools.qml

@@ -1,0 +1,13 @@
+Module QUAVControl.FlightMap
+
+# Main view controls
+FlightMap               1.0 FlightMap.qml
+ProximityRadarValues    1.0 ProximityRadarValues.qml
+
+#Widgets
+ProximityRadarVideoView 1.0 ProximityRadarVideoView.qml
+MapScale                1.0 MapScale.qml
+QUAVArtificialHorizon   1.0 QUAVArtificialHorizon.qml
+QUAVAttitudeWidget      1.0 QUAVAttitudeWidget.qml
+QUAVCompassWidget       1.0 QUAVCompassWidget.qml
+QUAVPitchIndicator      1.0 QUAVPitchIndicator.qml

@@ -1,0 +1,8 @@
+Module QUAVControl.FlightDisplay
+
+FlightDisplayViewWidgets        1.0 FlightDisplayViewWidgets.qml
+FlyView                         1.0 FlyView.qml
+FlyViewInstrumentalPanel        1.0 FlyViewInstrumentalPanel.qml
+FlyViewMap                      1.0 FlyViewMap.qml
+FlyViewVideo                    1.0 FlyViewVideo.qml
+FlyViewWidgetLayer              1.0 FlyViewWidgetLayer.qml

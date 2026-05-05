@@ -1,0 +1,20 @@
+Module QUAVControl.Controls
+
+AnalyzePage                           1.0 AnalyzePage.qml
+MainStatusIndicator                   1.0 MainStatusIndicator.qml
+MainToolBar                           1.0 MainToolBar.qml
+MAVLinkMessageButton                  1.0 MAVLinkMessageButton.qml
+QUAVButton                            1.0 QUAVButton.qml
+QUAVCheckBox                          1.0 QUAVCheckBox.qml
+QUAVColoredImage                      1.0 QUAVColoredImage.qml
+QUAVComboBox                          1.0 QUAVComboBox.qml
+QUAVFlickable                         1.0 QUAVFlickable.qml
+QUAVLabel                             1.0 QUAVLabel.qml
+QUAVMapLabel                          1.0 QUAVMapLabel.qml
+QUAVMouseArea                         1.0 QUAVMouseArea.qml
+QUAVPopupDialog                       1.0 QUAVPopupDialog.qml
+QUAVToolBarButton                     1.0 QUAVToolBarButton.qml
+QUAVToolInsets                        1.0 QUAVToolInsets.qml
+QUAVSimpleMessageDialog               1.0 QUAVSimpleMessageDialog.qml
+SetupPage                             1.0 SetupPage.qml
+SubMenuButton                         1.0 SubMenuButton.qml

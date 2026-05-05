@@ -1,0 +1,103 @@
+{
+    "version":      1,
+    "fileType":  "FactMetaData",
+    "QGC.MetaData.Facts":
+[
+{
+    "name":             "rotationNone",
+    "shortDesc":        "Forward",
+    "type":             "double",
+    "default":          0,
+    "decimalPlaces":    2,
+    "units":            "m"
+},
+{
+    "name":             "rotationYaw45",
+    "shortDesc":        "Forward/Right",
+    "type":             "double",
+    "default":          45,
+    "decimalPlaces":    2,
+    "units":            "m"
+},
+{
+    "name":             "rotationYaw90",
+    "shortDesc":        "Right",
+    "type":             "double",
+    "default":          90,
+    "decimalPlaces":    2,
+    "units":            "m"
+},
+{
+    "name":             "rotationYaw135",
+    "shortDesc":        "Rear/Right",
+    "default":          135,
+    "type":             "double",
+    "decimalPlaces":    2,
+    "units":            "m"
+},
+{
+    "name":             "rotationYaw180",
+    "shortDesc":        "Rear",
+    "default":          180,
+    "type":             "double",
+    "decimalPlaces":    2,
+    "units":            "m"
+},
+{
+    "name":             "rotationYaw225",
+    "shortDesc":        "Rear/Left",
+    "default":          225,
+    "type":             "double",
+    "decimalPlaces":    2,
+    "units":            "m"
+},
+{
+    "name":             "rotationYaw270",
+    "shortDesc":        "Left",
+    "default":          270,
+    "type":             "double",
+    "decimalPlaces":    2,
+    "units":            "m"
+},
+{
+    "name":             "rotationYaw315",
+    "shortDesc":        "Forward/Left",
+    "type":             "double",
+    "default":          315,
+    "decimalPlaces":    2,
+    "units":            "m"
+},
+{
+    "name":             "rotationPitch90",
+    "shortDesc":        "Up",
+    "type":             "double",
+    "default":          null,
+    "decimalPlaces":    2,
+    "units":            "m"
+},
+{
+    "name":             "rotationPitch270",
+    "shortDesc":        "Down",
+    "type":             "double",
+    "default":          null,
+    "decimalPlaces":    2,
+    "units":            "m"
+},
+{
+    "name":             "minDistance",
+    "shortDesc":        "Minimum distance sensor can detect",
+    "type":             "double",
+    "default":          null,
+    "decimalPlaces":    2,
+    "units":            "m"
+},
+{
+    "name":             "maxDistance",
+    "shortDesc":        "Maximum distance sensor can detect",
+    "type":             "double",
+    "default":          null,
+    "decimalPlaces":    2,
+    "units":            "m"
+}
+]
+}
